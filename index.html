@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Fahad Khan — Applied AI Engineer & Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fixed Video Canvas Background (Scroll Animation) -->
+  <div class="canvas-wrapper">
+    <canvas id="animation-canvas"></canvas>
+    <div class="canvas-gradient-overlay"></div>
+  </div>
+
+  <!-- Loading Overlay -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader-spinner"></div>
+    <div class="loader-text" id="loader-progress">0%</div>
+  </div>
+
+  <!-- Global Navigation Header -->
+  <header class="site-header">
+    <a href="#" class="logo">Fahad<span>Khan</span></a>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="#skills">Skills</a>
+    </nav>
+    <a href="#contact" class="btn-pill header-btn">
+      Get in touch
+      <span class="arrow-circle">→</span>
+    </a>
+  </header>
+
+  <!-- Main Scrollable Content Container -->
+  <main class="page-content" id="home">
+    
+    <!-- Hero Section (Directly Overlaid on Scroll Animation) -->
+    <section class="hero-section">
+      <div class="hero-top-grid">
+        <div class="hero-main-title">
+          <span class="eyebrow">Hey, I'm Fahad Khan</span>
+          <h1 class="glitch-title">Applied AI Engineer &amp;<br>Full Stack Developer</h1>
+        </div>
+        <div class="hero-statement">
+          <h2>Intelligent systems built<br>from end-to-end.</h2>
+          <p>Building AI-powered products, intelligent applications, and scalable backend systems with Next.js, TypeScript, PostgreSQL, and LLM/RAG architectures.</p>
+        </div>
+      </div>
+
+      <!-- 4 Numbered Pillars at the bottom of Hero -->
+      <div class="hero-pillars">
+        <div class="pillar-item">
+          <span class="pillar-num">#01</span>
+          <span class="pillar-label">Applied AI, RAG &amp; LLMs</span>
+        </div>
+        <div class="pillar-item">
+          <span class="pillar-num">#02</span>
+          <span class="pillar-label">Next.js, TypeScript &amp; React</span>
+        </div>
+        <div class="pillar-item">
+          <span class="pillar-num">#03</span>
+          <span class="pillar-label">PostgreSQL, Drizzle &amp; Redis</span>
+        </div>
+        <div class="pillar-item">
+          <span class="pillar-num">#04</span>
+          <span class="pillar-label">Deterministic Rule Engines &amp; APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll Spacer to let the Hero Frame Animation Play -->
+    <div class="hero-scroll-buffer"></div>
+
+    <!-- Curved Dark Surface Section matching reference -->
+    <div class="curved-dark-surface" id="about">
+      
+      <!-- Tech Stack / Trusted Ribbon -->
+      <div class="tech-ribbon-container">
+        <span class="ribbon-title">Core Technologies &amp; AI Frameworks</span>
+        <div class="tech-ribbon">
+          <div class="tech-badge">
+            <span class="badge-icon">🧠</span>
+            <span>LLMs &amp; RAG Systems</span>
+          </div>
+          <div class="tech-badge">
+            <span class="badge-icon">▲</span>
+            <span>Next.js</span>
+          </div>
+          <div class="tech-badge">
+            <span class="badge-icon">🔷</span>
+            <span>TypeScript</span>
+          </div>
+          <div class="tech-badge">
+            <span class="badge-icon">🐍</span>
+            <span>Python &amp; PyTorch</span>
+          </div>
+          <div class="tech-badge">
+            <span class="badge-icon">🐘</span>
+            <span>PostgreSQL &amp; Drizzle</span>
+          </div>
+          <div class="tech-badge">
+            <span class="badge-icon">🦁</span>
+            <span>NestJS &amp; Node.js</span>
+          </div>
+          <div class="tech-badge">
+            <span class="badge-icon">⚛</span>
+            <span>ReactJS</span>
+          </div>
+          <div class="tech-badge">
+            <span class="badge-icon">⚡</span>
+            <span>Redis</span>
+          </div>
+          <div class="tech-badge">
+            <span class="badge-icon">🐬</span>
+            <span>MySQL</span>
+          </div>
+          <div class="tech-badge">
+            <img src="assets/zoho-creator-icon.svg" alt="Zoho Creator" class="badge-custom-icon" width="16" height="16">
+            <span>Zoho Creator</span>
+          </div>
+          <div class="tech-badge">
+            <span class="badge-icon">🐙</span>
+            <span>Docker &amp; Git</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Engineering Metrics & System Impact Stats (Reference Image) -->
+      <section class="metrics-section">
+        <div class="metrics-grid-card">
+          <div class="metrics-grid-bg"></div>
+          
+          <div class="metric-item">
+            <div class="metric-header-row">
+              <span class="metric-eyebrow">QUERY & BACKEND OPTIMIZATION</span>
+              <div class="metric-header-divider"></div>
+            </div>
+            <div class="metric-number-wrap">
+              <span class="metric-value">90%</span>
+            </div>
+            <p class="metric-description">
+              Latency reduction achieved on key backend modules and promotional engines across production enterprise platforms.
+            </p>
+          </div>
+
+          <div class="metric-item">
+            <div class="metric-header-row">
+              <span class="metric-eyebrow">ENTERPRISE SCALE & MENTORSHIP</span>
+              <div class="metric-header-divider"></div>
+            </div>
+            <div class="metric-number-wrap">
+              <span class="metric-value">120<span class="metric-unit">+</span></span>
+            </div>
+            <p class="metric-description">
+              Live advertisers powered by deployed coupon modules and 200+ students mentored in MERN and Full-Stack web development.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Behind the Code / Selected Works -->
+      <section class="projects-section" id="projects">
+        <div class="section-header-split">
+          <div class="header-col-left">
+            <span class="section-tag">Behind the Code</span>
+            <h2 class="section-headline">Architecting Systems That Drive Real-World Scale</h2>
+          </div>
+          <div class="header-col-right">
+            <p class="section-desc">
+              Software Engineer with two years of professional experience building scalable backend APIs, modular microservices with NestJS & Node, and delivering end-to-end full stack web products.
+            </p>
+            <div class="cta-banner-mini">
+              <span class="cta-subtitle">Let's Build Something Meaningful Together</span>
+              <a href="#contact" class="btn-pill accent-btn">
+                Get in touch
+                <span class="arrow-circle">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Feature Project Cards: DA, Fiona Diamonds & Console.Hired -->
+        <div class="project-cards-grid">
+          
+          <!-- Project 1: Console.Hired -->
+          <div class="project-card">
+            <div class="card-image-wrap">
+              <img src="assets/console-hired-project.png" alt="Console.Hired AI Resume Analyzer & Mock Interview Platform" loading="lazy">
+              <div class="card-overlay">
+                <span class="card-pill">Applied AI &amp; Next.js</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-header">
+                <h3>Console.Hired</h3>
+                <span class="card-metric">ATS &amp; RAG Evaluator</span>
+              </div>
+              <p class="card-text">AI career coach that analyzes resumes against job descriptions, pinpoints skill gaps, and conducts personalized mock interviews with rubric evaluations.</p>
+              <div class="tech-tags">
+                <span>Next.js</span>
+                <span>TypeScript</span>
+                <span>PostgreSQL</span>
+                <span>Drizzle ORM</span>
+                <span>LLMs</span>
+                <span>RAG</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="https://console-hired.vercel.app/" target="_blank" rel="noopener noreferrer" class="live-demo-link">
+                  <span>See Live App</span> <span class="arrow-up-right">↗</span>
+                </a>
+                <a href="https://github.com/FahadKhan9/Console.Hired" target="_blank" rel="noopener noreferrer" class="repo-link">
+                  GitHub →
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Dealer Alchemist (DA) -->
+          <div class="project-card">
+            <div class="card-image-wrap">
+              <img src="assets/dealer-alchemist-project.png" alt="Dealer Alchemist Platform" loading="lazy">
+              <div class="card-overlay">
+                <span class="card-pill">Laravel &amp; Microservices</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-header">
+                <h3>Dealer Alchemist (DA)</h3>
+                <span class="card-metric">90% Latency Drop</span>
+              </div>
+              <p class="card-text">Promotional coupon tool module deployed across 120+ advertisers. Optimized core backend paths reducing latency by 90% and transitioned architecture to microservices with Klaviyo.</p>
+              <div class="tech-tags">
+                <span>Laravel (PHP)</span>
+                <span>Microservices</span>
+                <span>MySQL</span>
+                <span>Klaviyo</span>
+                <span>REST APIs</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="projects.html" class="live-demo-link">
+                  <span>View Details</span> <span class="arrow-up-right">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Fiona Diamonds -->
+          <div class="project-card">
+            <div class="card-image-wrap">
+              <img src="assets/fiona-diamonds-project.png" alt="Fiona Diamonds Multi-Store Platform" loading="lazy">
+              <div class="card-overlay">
+                <span class="card-pill">Node.js &amp; CRM Integration</span>
+              </div>
+            </div>
+            <div class="card-info">
+              <div class="card-header">
+                <h3>Fiona Diamonds Platform</h3>
+                <span class="card-metric">Multi-Store Scale</span>
+              </div>
+              <p class="card-text">Integrated WebEngage marketing automation supporting targeted diamond sales campaigns across retail stores. Implemented custom Zoho CRM synchronization scripts.</p>
+              <div class="tech-tags">
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MySQL</span>
+                <span>WebEngage</span>
+                <span>Zoho CRM</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="projects.html" class="live-demo-link">
+                  <span>View Details</span> <span class="arrow-up-right">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Real-Time Production Showcase Banner -->
+      <section class="realtime-work-section">
+        <div class="realtime-work-card">
+          <div class="realtime-content">
+            <div class="realtime-badge">
+              <span class="live-dot-pulse"></span>
+              <span>LIVE PRODUCTION WORK</span>
+            </div>
+            <h2 class="realtime-title">See Some of My Real-Time Work</h2>
+            <p class="realtime-desc">
+              Experience <strong>Console.Hired</strong> live in action — an AI-powered resume analyzer, ATS scorer, and real-time interactive mock interview platform deployed on Vercel.
+            </p>
+            <div class="realtime-meta-tags">
+              <span>Next.js 15</span>
+              <span>TypeScript</span>
+              <span>PostgreSQL</span>
+              <span>Drizzle ORM</span>
+              <span>LLMs &amp; RAG</span>
+            </div>
+          </div>
+          <div class="realtime-action">
+            <a href="https://console-hired.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-pill accent-btn realtime-btn">
+              <span>Launch Console.Hired</span>
+              <span class="arrow-circle">↗</span>
+            </a>
+            <span class="realtime-url-preview">console-hired.vercel.app</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Engineering Architecture & Capabilities -->
+      <section class="skills-section" id="skills">
+        <div class="skills-header">
+          <span class="section-tag">Technical Competencies</span>
+          <h2 class="section-headline">Skills &amp; Engineering Disciplines</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon">🤖</div>
+            <h3>Applied AI &amp; LLMs</h3>
+            <p>RAG pipelines, LLM integration, rubric evaluation, prompt engineering, and deterministic rule engines.</p>
+            <ul class="skill-list">
+              <li>RAG Systems &amp; Vector Workflows</li>
+              <li>LLM App Development &amp; Claude AI</li>
+              <li>AI Model Evaluation &amp; Rubrics</li>
+              <li>Python, NumPy &amp; Pandas ML</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3>Full-Stack &amp; Next.js</h3>
+            <p>Modern React frameworks, type-safe full stack architectures, server components, and responsive design systems.</p>
+            <ul class="skill-list">
+              <li>Next.js &amp; React Development</li>
+              <li>TypeScript, JavaScript (ESNext)</li>
+              <li>Tailwind CSS &amp; Bootstrap 5</li>
+              <li>State Management &amp; REST/JSON APIs</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">🛡️</div>
+            <h3>Backend Engineering</h3>
+            <p>Scalable backend services, high-throughput microservices, API contracts, and workflow automation.</p>
+            <ul class="skill-list">
+              <li>NestJS &amp; Node.js (Express)</li>
+              <li>Laravel (PHP) &amp; Django/Flask</li>
+              <li>Microservices &amp; System Design</li>
+              <li>Swagger Documentation &amp; Webhooks</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">💾</div>
+            <h3>Databases &amp; DevOps</h3>
+            <p>Relational databases, ORMs, document stores, in-memory caching, and modern CI/CD containers.</p>
+            <ul class="skill-list">
+              <li>PostgreSQL &amp; Drizzle ORM</li>
+              <li>MySQL &amp; MongoDB Databases</li>
+              <li>Redis Caching &amp; Performance</li>
+              <li>Git, Docker, AWS &amp; Postman</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Workflow Plan / 2-Week Sprint (Reference Image 1) -->
+      <section class="workflow-section">
+        <div class="workflow-card">
+          <div class="card-tag-pill">
+            <span class="tag-dot"></span>
+            <span>WORKFLOW PLAN</span>
+          </div>
+
+          <div class="workflow-header-grid">
+            <h2 class="workflow-headline">A focused <em>two-week</em> engineering sprint from architecture to production.</h2>
+            <p class="workflow-description">
+              This structured process was developed as a rapid, high-impact sprint — from system architecture, API schema contracts, database optimization, frontend engineering, to automated CI/CD and edge deployment.
+            </p>
+          </div>
+
+          <!-- Interactive Milestone Roadmap Track -->
+          <div class="workflow-roadmap">
+            <div class="roadmap-grid-lines">
+              <div class="grid-col"><span class="day-label">Day 1</span></div>
+              <div class="grid-col"><span class="day-label">Day 3</span></div>
+              <div class="grid-col"><span class="day-label">Day 6</span></div>
+              <div class="grid-col"><span class="day-label">Day 9</span></div>
+              <div class="grid-col"><span class="day-label">Day 12</span></div>
+              <div class="grid-col"><span class="day-label">Day 14</span></div>
+            </div>
+
+            <div class="roadmap-nodes-container">
+              <!-- Node 1 -->
+              <div class="roadmap-pill node-pos-1">
+                <span class="pill-icon">🔍</span>
+                <span class="pill-title">System Architecture & Schema</span>
+                <span class="pill-duration">1 day</span>
+              </div>
+
+              <!-- Node 2 -->
+              <div class="roadmap-pill node-pos-2">
+                <span class="pill-icon">⚙️</span>
+                <span class="pill-title">API Contracts & Database Design</span>
+                <span class="pill-duration">2 days</span>
+              </div>
+
+              <!-- Node 3 -->
+              <div class="roadmap-pill node-pos-3">
+                <span class="pill-icon">🧱</span>
+                <span class="pill-title">Core Backend & Auth Services</span>
+                <span class="pill-duration">3 days</span>
+              </div>
+
+              <!-- Node 4 -->
+              <div class="roadmap-pill node-pos-4">
+                <span class="pill-icon">⚡</span>
+                <span class="pill-title">Responsive UI & State Engine</span>
+                <span class="pill-duration">3 days</span>
+              </div>
+
+              <!-- Node 5 -->
+              <div class="roadmap-pill node-pos-5">
+                <span class="pill-icon">🧪</span>
+                <span class="pill-title">Automated E2E Testing & Audits</span>
+                <span class="pill-duration">2 days</span>
+              </div>
+
+              <!-- Node 6 -->
+              <div class="roadmap-pill node-pos-6">
+                <span class="pill-icon">🚀</span>
+                <span class="pill-title">CI/CD Pipeline & Edge Deploy</span>
+                <span class="pill-duration">2 days</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="workflow-footer-note">
+            <span class="note-dot"></span>
+            <span>A disciplined 2-week agile lifecycle ensures zero technical debt, sub-50ms latency, and rock-solid production readiness.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: System Palette & Architecture Matrix (Reference Image 2) -->
+      <section class="palette-section">
+        <div class="palette-card">
+          <div class="card-tag-pill">
+            <span class="tag-dot"></span>
+            <span>SYSTEM PALETTE & ARCHITECTURE</span>
+          </div>
+
+          <h2 class="palette-headline">
+            The architecture supports focus, sub-50ms latency, and the idea of an intelligent, scalable software system.
+          </h2>
+
+          <!-- Visual Architecture Ring & Floating Telemetry Inspector Cards -->
+          <div class="palette-visual-wrapper">
+            
+            <!-- Central Orbit Ring -->
+            <div class="palette-orbit-container">
+              <div class="orbit-ring-outer"></div>
+              <div class="orbit-ring-inner">
+                <div class="orbit-core-pulse">
+                  <span class="core-label">CORE<br>ENGINE</span>
+                </div>
+              </div>
+              <div class="orbit-node node-orbit-1"></div>
+              <div class="orbit-node node-orbit-2"></div>
+              <div class="orbit-node node-orbit-3"></div>
+              <div class="orbit-node node-orbit-4"></div>
+            </div>
+
+            <!-- Floating Inspector Glass Card 1 (Top Left) -->
+            <div class="inspector-card card-top-left">
+              <div class="inspector-header">
+                <span class="inspector-title">AI &amp; RAG Layer</span>
+                <span class="inspector-badge">LLMs / Evals</span>
+              </div>
+              <p class="inspector-desc">LLM agents, RAG retrieval workflows, rubric evaluations, and bilingual rule engines with citations.</p>
+              <div class="inspector-metrics">
+                <div><span>MODELS</span><strong>Claude / OpenAI</strong></div>
+                <div><span>PATTERNS</span><strong>RAG &amp; Rules</strong></div>
+              </div>
+            </div>
+
+            <!-- Floating Inspector Glass Card 2 (Top Right) -->
+            <div class="inspector-card card-top-right">
+              <div class="inspector-header">
+                <span class="inspector-title">Frontend &amp; Full-Stack</span>
+                <span class="inspector-badge">Next.js / React</span>
+              </div>
+              <p class="inspector-desc">Next.js, TypeScript, Tailwind, and ReactJS for responsive, high-performance UI and component states.</p>
+              <div class="inspector-metrics">
+                <div><span>FRAMEWORK</span><strong>Next.js / TS</strong></div>
+                <div><span>STYLING</span><strong>Modern UI</strong></div>
+              </div>
+            </div>
+
+            <!-- Floating Inspector Glass Card 3 (Bottom Left) -->
+            <div class="inspector-card card-bottom-left">
+              <div class="inspector-header">
+                <span class="inspector-title">Database &amp; Data Tier</span>
+                <span class="inspector-badge">Postgres &amp; ORM</span>
+              </div>
+              <p class="inspector-desc">PostgreSQL with Drizzle ORM, MySQL schemas, MongoDB document collections, and Redis caching.</p>
+              <div class="inspector-metrics">
+                <div><span>PRIMARY DB</span><strong>PostgreSQL</strong></div>
+                <div><span>ORM</span><strong>Drizzle ORM</strong></div>
+              </div>
+            </div>
+
+            <!-- Floating Inspector Glass Card 4 (Bottom Right) -->
+            <div class="inspector-card card-bottom-right">
+              <div class="inspector-header">
+                <span class="inspector-title">Backend &amp; Microservices</span>
+                <span class="inspector-badge">NestJS / Node / PHP</span>
+              </div>
+              <p class="inspector-desc">NestJS, Node.js (Express), Laravel microservices, Docker containers, and high-throughput APIs.</p>
+              <div class="inspector-metrics">
+                <div><span>OPTIMIZATION</span><strong>-90% Latency</strong></div>
+                <div><span>APIs</span><strong>REST &amp; Swagger</strong></div>
+              </div>
+            </div>
+
+            <!-- Bottom Floating Action Pill -->
+            <div class="palette-action-pill">
+              <a href="projects.html" class="action-pill-btn">
+                <span class="action-icon">↗</span>
+                <span>View All Projects & Systems</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: High-Impact Scale & Engineering Inquiry Form -->
+      <section class="inquiry-section" id="contact">
+        <div class="inquiry-container">
+          
+          <!-- Header Layout matching Reference -->
+          <div class="inquiry-header">
+            <div class="inquiry-title-group">
+              <h2 class="inquiry-title">
+                <span class="title-top">READY TO</span>
+                <span class="title-bottom">
+                  <span class="title-accent">BUILD</span>
+                  <span class="title-rest">& SCALE YOUR PRODUCT?</span>
+                </span>
+              </h2>
+            </div>
+            <div class="inquiry-pill-badge">
+              <span class="pill-badge-label">LET'S TALK</span>
+              <span class="pill-badge-desc">Tell me about your product vision & engineering goals</span>
+            </div>
+          </div>
+
+          <!-- Minimalist Underline Form Layout matching Reference -->
+          <form class="inquiry-form" id="inquiryForm" onsubmit="event.preventDefault(); handleInquirySubmit();">
+            <div class="form-grid">
+              
+              <!-- Field 1 -->
+              <div class="form-group">
+                <label for="userName">YOUR NAME *</label>
+                <input type="text" id="userName" name="name" placeholder="Alex Morgan" required autocomplete="name">
+              </div>
+
+              <!-- Field 2 -->
+              <div class="form-group">
+                <label for="userPhone">YOUR NUMBER *</label>
+                <input type="tel" id="userPhone" name="phone" placeholder="+91 8718088748" required autocomplete="tel">
+              </div>
+
+              <!-- Field 3 -->
+              <div class="form-group">
+                <label for="userEmail">YOUR EMAIL *</label>
+                <input type="email" id="userEmail" name="email" placeholder="fahad96133@gmail.com" required autocomplete="email">
+              </div>
+
+              <!-- Field 4 -->
+              <div class="form-group">
+                <label for="timeline">HOW SOON DO YOU WANT TO LAUNCH?</label>
+                <div class="select-wrapper">
+                  <select id="timeline" name="timeline">
+                    <option value="1-month">&lt; 1 Month (Fast-Track MVP)</option>
+                    <option value="1-3-months" selected>1 - 3 Months</option>
+                    <option value="3-6-months">3 - 6 Months</option>
+                    <option value="flexible">Flexible / Long-Term Retainer</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Field 5 -->
+              <div class="form-group">
+                <label for="challenge">WHAT'S YOUR BIGGEST TECHNICAL CHALLENGE RIGHT NOW?</label>
+                <div class="select-wrapper">
+                  <select id="challenge" name="challenge">
+                    <option value="scale" selected>Scaling high traffic &amp; database latency</option>
+                    <option value="ai">Integrating AI agents, RAG &amp; LLM capabilities</option>
+                    <option value="mvp">Building an AI / full-stack product with Next.js &amp; Postgres</option>
+                    <option value="modernize">Modernizing legacy stack to NestJS / Node / React</option>
+                    <option value="cloud">Cloud microservices &amp; third-party integrations</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Field 6 -->
+              <div class="form-group">
+                <label for="budget">ESTIMATED ENGINEERING BUDGET?</label>
+                <div class="select-wrapper">
+                  <select id="budget" name="budget">
+                    <option value="5-15k">$5,000 - $15,000</option>
+                    <option value="15-35k" selected>$15,000 - $35,000</option>
+                    <option value="35-75k">$35,000 - $75,000</option>
+                    <option value="75k+">$75,000+</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Field 7 -->
+              <div class="form-group">
+                <label for="scale">WHAT'S YOUR ESTIMATED USER SCALE / TRAFFIC?</label>
+                <div class="select-wrapper">
+                  <select id="scale" name="scale">
+                    <option value="pre-launch">Early Stage / Pre-launch</option>
+                    <option value="10k-100k" selected>10,000 - 100,000 Active Users</option>
+                    <option value="100k-1m">100,000 - 1,000,000 Active Users</option>
+                    <option value="enterprise">1M+ High-Throughput Enterprise</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Field 8 -->
+              <div class="form-group">
+                <label for="specs">DO YOU HAVE FIGMA DESIGNS OR API SPECS READY?</label>
+                <div class="select-wrapper">
+                  <select id="specs" name="specs">
+                    <option value="yes" selected>Yes, Figma designs & specs ready to code</option>
+                    <option value="in-progress">In progress / partial mockups</option>
+                    <option value="no">No, need complete design & architecture</option>
+                  </select>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Submit Button & Feedback Status -->
+            <div class="form-actions">
+              <button type="submit" class="btn-pill accent-btn inquiry-submit-btn" id="submitBtn">
+                <span>SUBMIT INQUIRY</span>
+                <span class="arrow-circle">→</span>
+              </button>
+              <div class="form-status-msg" id="formStatus"></div>
+            </div>
+          </form>
+
+        </div>
+      </section>
+
+      <!-- Section 7: Footer -->
+      <footer class="site-footer">
+        <div class="footer-bottom">
+          <span class="footer-logo">Fahad<span>Khan</span></span>
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/fahad-khan-0706a4245" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:fahad96133@gmail.com">Email</a>
+          </div>
+          <span class="copyright">© 2026 Fahad Khan. Software Engineer & Full Stack Developer.</span>
+        </div>
+      </footer>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

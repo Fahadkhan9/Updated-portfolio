@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Featured Projects &amp; AI Systems — Fahad Khan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="projects-page-body">
+  
+  <!-- Ambient Dark Background Shading & Blueprint Grid -->
+  <div class="projects-ambient-bg">
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+    <div class="ambient-grid-overlay"></div>
+  </div>
+
+  <!-- Global Navigation Header -->
+  <header class="site-header">
+    <a href="index.html" class="logo">Fahad<span>Khan</span></a>
+    <nav class="nav-links">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="projects.html" class="active-nav">Projects</a>
+      <a href="index.html#skills">Skills</a>
+    </nav>
+    <a href="index.html#contact" class="btn-pill header-btn">
+      Get in touch
+      <span class="arrow-circle">→</span>
+    </a>
+  </header>
+
+  <main class="projects-main-container">
+    
+    <!-- Section 1: Page Header & Category Filter (Top Hero) -->
+    <section class="projects-hero-section">
+      <div class="projects-hero-inner">
+        <span class="section-tag">Selected AI Products &amp; Production Systems</span>
+        <h1 class="projects-page-title">
+          Applied AI Applications,<br>Intelligent Platforms &amp; Scalable Systems
+        </h1>
+        <p class="projects-page-subtext">
+          A showcase of intelligent AI applications, RAG-powered systems, bilingual compliance engines, and production backend architectures engineered with Next.js, TypeScript, LLMs, PostgreSQL, NestJS, and Node.js.
+        </p>
+
+        <!-- Interactive Category Filters -->
+        <div class="projects-filter-bar">
+          <button class="filter-btn active" onclick="filterProjects('all', this)">All Systems (7)</button>
+          <button class="filter-btn" onclick="filterProjects('ai', this)">Applied AI &amp; RAG</button>
+          <button class="filter-btn" onclick="filterProjects('backend', this)">Backend &amp; Microservices</button>
+          <button class="filter-btn" onclick="filterProjects('enterprise', this)">Enterprise Scale</button>
+          <button class="filter-btn" onclick="filterProjects('crm', this)">CRM &amp; Integrations</button>
+          <button class="filter-btn" onclick="filterProjects('fullstack', this)">Full Stack &amp; MERN</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: All Projects Showcase Grid -->
+    <section class="all-projects-section">
+      <div class="projects-gallery-grid" id="projectsGrid">
+
+        <!-- Project 1: Console.Hired -->
+        <article class="project-showcase-card" data-category="ai">
+          <div class="showcase-img-wrap">
+            <img src="assets/console-hired-project.png" alt="Console.Hired AI Resume Analyzer & Mock Interview Platform" loading="lazy">
+            <div class="showcase-overlay-pill">Applied AI &amp; Career Coach</div>
+          </div>
+          <div class="showcase-content">
+            <div class="showcase-header">
+              <h2>Console.Hired</h2>
+              <span class="showcase-metric">ATS &amp; RAG Evaluator</span>
+            </div>
+            <p class="showcase-desc">
+              AI-powered career coach that analyzes resumes against target job descriptions, identifies skill gaps, and conducts personalized mock interviews with rubric-based answer evaluations and detailed feedback.
+            </p>
+            <div class="showcase-specs">
+              <div class="spec-row"><span>Architecture:</span> Next.js + TypeScript + RAG &amp; LLM Pipelines</div>
+              <div class="spec-row"><span>Database &amp; ORM:</span> PostgreSQL Relational Database + Drizzle ORM</div>
+            </div>
+            <div class="tech-tags">
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>PostgreSQL</span>
+              <span>Drizzle ORM</span>
+              <span>LLMs</span>
+              <span>RAG</span>
+            </div>
+            <div class="showcase-actions">
+              <a href="https://console-hired.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-pill accent-btn">Launch Live App <span class="arrow-circle">↗</span></a>
+              <a href="https://github.com/FahadKhan9/Console.Hired" target="_blank" rel="noopener noreferrer" class="btn-pill">GitHub Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Nirmaan Sahayak AI -->
+        <article class="project-showcase-card" data-category="ai">
+          <div class="showcase-img-wrap">
+            <img src="assets/nirmaan-sahayak-project.png" alt="Nirmaan Sahayak AI Compliance Assistant" loading="lazy">
+            <div class="showcase-overlay-pill">Bilingual AI &amp; Rule Engine</div>
+          </div>
+          <div class="showcase-content">
+            <div class="showcase-header">
+              <h2>Nirmaan Sahayak AI</h2>
+              <span class="showcase-metric">Hindi &amp; English</span>
+            </div>
+            <p class="showcase-desc">
+              AI compliance assistant that interprets building-plan requirements in Hindi and English, validating blueprints against Madhya Pradesh Bhumi Vikas Rules via a deterministic TypeScript rule engine with citations and automated testing.
+            </p>
+            <div class="showcase-specs">
+              <div class="spec-row"><span>Architecture:</span> TypeScript Deterministic Rule Engine + Claude AI Integration</div>
+              <div class="spec-row"><span>Evaluation:</span> Automated Rule Verification &amp; Bilingual NL Query Parsing</div>
+            </div>
+            <div class="tech-tags">
+              <span>TypeScript</span>
+              <span>Claude AI</span>
+              <span>LLMs</span>
+              <span>Rule Engine</span>
+              <span>Evals</span>
+              <span>Automated Testing</span>
+            </div>
+            <div class="showcase-actions">
+              <a href="https://github.com/FahadKhan9/Nirmaan-Sahayak-AI" target="_blank" rel="noopener noreferrer" class="btn-pill accent-btn">View Repository <span class="arrow-circle">→</span></a>
+              <a href="index.html#contact" class="btn-pill">Discuss Architecture</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Support Ops -->
+        <article class="project-showcase-card" data-category="ai">
+          <div class="showcase-img-wrap">
+            <img src="assets/support-ops-rag.svg" alt="Support Ops AI RAG Platform" loading="lazy">
+            <div class="showcase-overlay-pill">AI RAG &amp; Ops Automation</div>
+          </div>
+          <div class="showcase-content">
+            <div class="showcase-header">
+              <h2>Support Ops</h2>
+              <span class="showcase-metric">Autonomous RAG Workflows</span>
+            </div>
+            <p class="showcase-desc">
+              Intelligent support operations platform engineered to streamline support workflows, automate operational tasks with RAG vector search, and power scalable backend-driven application architectures.
+            </p>
+            <div class="showcase-specs">
+              <div class="spec-row"><span>Architecture:</span> RAG Vector Engine + Backend-Driven Support System</div>
+              <div class="spec-row"><span>Integration:</span> Automated Operational Task Pipelines &amp; REST Services</div>
+            </div>
+            <div class="tech-tags">
+              <span>Node.js</span>
+              <span>TypeScript</span>
+              <span>RAG</span>
+              <span>Vector Search</span>
+              <span>AI Automation</span>
+              <span>REST APIs</span>
+            </div>
+            <div class="showcase-actions">
+              <a href="https://github.com/FahadKhan9/Support-ops" target="_blank" rel="noopener noreferrer" class="btn-pill accent-btn">View Repository <span class="arrow-circle">→</span></a>
+              <a href="index.html#contact" class="btn-pill">Discuss Architecture</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Dealer Alchemist -->
+        <article class="project-showcase-card" data-category="backend">
+          <div class="showcase-img-wrap">
+            <img src="assets/dealer-alchemist-project.png" alt="Dealer Alchemist Platform" loading="lazy">
+            <div class="showcase-overlay-pill">Enterprise & Microservices</div>
+          </div>
+          <div class="showcase-content">
+            <div class="showcase-header">
+              <h2>Dealer Alchemist (DA)</h2>
+              <span class="showcase-metric">90% Latency Drop</span>
+            </div>
+            <p class="showcase-desc">
+              Developed and enhanced a promotional coupon tool module deployed across 120+ advertisers. Optimized key backend modules reducing latency by up to 90%, transitioned application architecture from monolithic to microservices, and integrated Klaviyo marketing automation workflows.
+            </p>
+            <div class="showcase-specs">
+              <div class="spec-row"><span>Architecture:</span> Laravel (PHP) + Microservices Architecture + Klaviyo</div>
+              <div class="spec-row"><span>Database:</span> MySQL Schema Optimization & Query Indexing</div>
+            </div>
+            <div class="tech-tags">
+              <span>Laravel (PHP)</span>
+              <span>Microservices</span>
+              <span>MySQL</span>
+              <span>Klaviyo</span>
+              <span>REST APIs</span>
+              <span>Git</span>
+            </div>
+            <div class="showcase-actions">
+              <a href="index.html#contact" class="btn-pill accent-btn">Discuss Architecture <span class="arrow-circle">→</span></a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="btn-pill">GitHub Profile</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: NSC DDC -->
+        <article class="project-showcase-card" data-category="backend">
+          <div class="showcase-img-wrap">
+            <img src="assets/nsc-project.png" alt="NSC National Safety Council DDC" loading="lazy">
+            <div class="showcase-overlay-pill">NestJS & REST APIs</div>
+          </div>
+          <div class="showcase-content">
+            <div class="showcase-header">
+              <h2>NSC (National Safety Council) – DDC</h2>
+              <span class="showcase-metric">Swagger Documented</span>
+            </div>
+            <p class="showcase-desc">
+              Designed and implemented the database setup and schema for the project boilerplate, ensuring a scalable and robust API foundation. Developed multiple modular REST APIs for the frontend team and implemented comprehensive Swagger documentation for clear cross-team collaboration.
+            </p>
+            <div class="showcase-specs">
+              <div class="spec-row"><span>Architecture:</span> NestJS Modular Architecture + RESTful Services</div>
+              <div class="spec-row"><span>Tooling:</span> Swagger API Documentation + MySQL Relational Database</div>
+            </div>
+            <div class="tech-tags">
+              <span>NestJS</span>
+              <span>TypeScript</span>
+              <span>Node.js</span>
+              <span>MySQL</span>
+              <span>Swagger</span>
+              <span>REST APIs</span>
+            </div>
+            <div class="showcase-actions">
+              <a href="index.html#contact" class="btn-pill accent-btn">Discuss Architecture <span class="arrow-circle">→</span></a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="btn-pill">GitHub Profile</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Fiona Diamonds -->
+        <article class="project-showcase-card" data-category="crm">
+          <div class="showcase-img-wrap">
+            <img src="assets/fiona-diamonds-project.png" alt="Fiona Diamonds Multi-Store Platform" loading="lazy">
+            <div class="showcase-overlay-pill">CRM & Automation</div>
+          </div>
+          <div class="showcase-content">
+            <div class="showcase-header">
+              <h2>Fiona Diamonds Platform</h2>
+              <span class="showcase-metric">Multi-Store Scale</span>
+            </div>
+            <p class="showcase-desc">
+              Integrated WebEngage customer engagement and marketing automation platform, enabling targeted campaigns supporting diamond sales across multiple retail stores. Implemented custom Zoho CRM scripts for client data updates, synchronization, and automated record management.
+            </p>
+            <div class="showcase-specs">
+              <div class="spec-row"><span>Architecture:</span> Node.js & Express.js Backend Services</div>
+              <div class="spec-row"><span>Integrations:</span> WebEngage Marketing Automation + Zoho CRM</div>
+            </div>
+            <div class="tech-tags">
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MySQL</span>
+              <span>WebEngage</span>
+              <span>Zoho CRM</span>
+              <span>Custom Scripts</span>
+            </div>
+            <div class="showcase-actions">
+              <a href="index.html#contact" class="btn-pill accent-btn">Discuss Architecture <span class="arrow-circle">→</span></a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="btn-pill">GitHub Profile</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Coding Ninjas Mentorship -->
+        <article class="project-showcase-card" data-category="fullstack">
+          <div class="showcase-img-wrap">
+            <img src="assets/project-2.jpg" alt="Coding Ninjas Full Stack Mentorship" loading="lazy">
+            <div class="showcase-overlay-pill">Full Stack & MERN</div>
+          </div>
+          <div class="showcase-content">
+            <div class="showcase-header">
+              <h2>Full-Stack Mentorship Hub (Coding Ninjas)</h2>
+              <span class="showcase-metric">200+ Mentored</span>
+            </div>
+            <p class="showcase-desc">
+              Mentored 200+ students in MERN stack (MongoDB, Express, React, Node.js) and Full-Stack development as a Teaching Assistant at Coding Ninjas. Built full-stack code boilerplates, conducted code reviews, and guided learners in building end-to-end web products.
+            </p>
+            <div class="showcase-specs">
+              <div class="spec-row"><span>Architecture:</span> ReactJS + Node.js (Express) Full Stack</div>
+              <div class="spec-row"><span>Database:</span> MongoDB NoSQL + Relational Concepts</div>
+            </div>
+            <div class="tech-tags">
+              <span>ReactJS</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB</span>
+              <span>HTML5 / CSS3</span>
+              <span>Bootstrap 5</span>
+            </div>
+            <div class="showcase-actions">
+              <a href="index.html#contact" class="btn-pill accent-btn">Discuss Architecture <span class="arrow-circle">→</span></a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="btn-pill">GitHub Profile</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Zoho Creator -->
+        <article class="project-showcase-card" data-category="crm">
+          <div class="showcase-img-wrap">
+            <img src="assets/zoho-creator-icon.svg" alt="Zoho Creator Low Code Solutions" loading="lazy" style="object-fit: contain; background: #0b1120; padding: 24px;">
+            <div class="showcase-overlay-pill">Low-Code &amp; Workflows</div>
+          </div>
+          <div class="showcase-content">
+            <div class="showcase-header">
+              <h2>Zoho Creator Custom Workflows</h2>
+              <span class="showcase-metric">Low-Code Cloud</span>
+            </div>
+            <p class="showcase-desc">
+              Engineered low-code custom business applications and automated workflow pipelines using Zoho Creator and custom scripts. Streamlined client record lifecycles, automated notifications, and integrated external webhooks for live data synchronization.
+            </p>
+            <div class="showcase-specs">
+              <div class="spec-row"><span>Architecture:</span> Zoho Creator Low-Code Engine + Custom Scripts</div>
+              <div class="spec-row"><span>Integration:</span> REST APIs, Webhooks & Automated Workflows</div>
+            </div>
+            <div class="tech-tags">
+              <span>Zoho Creator</span>
+              <span>Low-Code</span>
+              <span>REST APIs</span>
+              <span>Automation</span>
+              <span>BitBucket</span>
+              <span>Git</span>
+            </div>
+            <div class="showcase-actions">
+              <a href="index.html#contact" class="btn-pill accent-btn">Discuss Architecture <span class="arrow-circle">→</span></a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="btn-pill">GitHub Profile</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6: Problem Solving & Microservices -->
+        <article class="project-showcase-card" data-category="enterprise">
+          <div class="showcase-img-wrap">
+            <img src="assets/project-3.jpg" alt="High-Performance Backend & Algorithms" loading="lazy">
+            <div class="showcase-overlay-pill">Backend & Algorithms</div>
+          </div>
+          <div class="showcase-content">
+            <div class="showcase-header">
+              <h2>High-Performance Problem Solving & Microservices</h2>
+              <span class="showcase-metric">Near 5★ HackerRank</span>
+            </div>
+            <p class="showcase-desc">
+              Rigorous problem-solving and algorithmic engineering (achieved near 5-star problem solving rating on HackerRank). Implemented low-latency backend architectures with Redis caching, PostgreSQL/MySQL database pooling, and Agentic AI workflow patterns.
+            </p>
+            <div class="showcase-specs">
+              <div class="spec-row"><span>Architecture:</span> NestJS & Node.js Microservices + Redis In-Memory Layer</div>
+              <div class="spec-row"><span>Database:</span> PostgreSQL & MySQL High-Availability Setups</div>
+            </div>
+            <div class="tech-tags">
+              <span>NestJS</span>
+              <span>Redis</span>
+              <span>PostgreSQL</span>
+              <span>MySQL</span>
+              <span>System Design</span>
+              <span>Agentic AI</span>
+            </div>
+            <div class="showcase-actions">
+              <a href="index.html#contact" class="btn-pill accent-btn">Discuss Architecture <span class="arrow-circle">→</span></a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="btn-pill">GitHub Profile</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Section 3: 3-Month Production Release Changelog & Quarterly Retrospective -->
+    <section class="retrospective-section">
+      <div class="retrospective-card">
+        <div class="retrospective-header">
+          <span class="section-tag">3-Month Retrospective</span>
+          <h2 class="retrospective-title">Production Milestones & Engineering Velocity</h2>
+          <p class="retrospective-desc">
+            A chronological breakdown of core production achievements, microservices transitions, and performance optimizations delivered over recent quarters.
+          </p>
+        </div>
+
+        <div class="timeline-months-grid">
+          
+          <!-- Month 1 -->
+          <div class="month-card">
+            <div class="month-badge">
+              <span class="month-num">MONTH 01</span>
+              <span class="month-name">Dealer Alchemist</span>
+            </div>
+            <h3 class="month-title">Microservices Transition & 90% Latency Drop</h3>
+            <p class="month-text">
+              Developed coupon tool deployed to 120+ advertisers, optimized core modules reducing latency by 90%, and migrated monolithic architecture toward decoupled microservices with Klaviyo integration.
+            </p>
+            <div class="month-stats">
+              <div class="stat-pill"><span>Latency:</span> <strong>-90%</strong></div>
+              <div class="stat-pill"><span>Scale:</span> <strong>120+ Advertisers</strong></div>
+            </div>
+            <ul class="month-highlights">
+              <li>Decoupled promotional coupon modules into microservices</li>
+              <li>Optimized MySQL query execution and backend execution paths</li>
+              <li>Integrated Klaviyo marketing automation workflows</li>
+            </ul>
+          </div>
+
+          <!-- Month 2 -->
+          <div class="month-card">
+            <div class="month-badge">
+              <span class="month-num">MONTH 02</span>
+              <span class="month-name">NSC – DDC</span>
+            </div>
+            <h3 class="month-title">NestJS Schema Setup & Swagger API Foundation</h3>
+            <p class="month-text">
+              Designed and implemented database setup and schema for project boilerplate. Developed modular NestJS APIs with interactive Swagger documentation for seamless cross-functional team collaboration.
+            </p>
+            <div class="month-stats">
+              <div class="stat-pill"><span>Framework:</span> <strong>NestJS</strong></div>
+              <div class="stat-pill"><span>Docs:</span> <strong>Swagger UI</strong></div>
+            </div>
+            <ul class="month-highlights">
+              <li>Architected relational database schema boilerplate for scale</li>
+              <li>Built modular NestJS controllers, services, and DTOs</li>
+              <li>Published Swagger API documentation for frontend teams</li>
+            </ul>
+          </div>
+
+          <!-- Month 3 -->
+          <div class="month-card">
+            <div class="month-badge">
+              <span class="month-num">MONTH 03</span>
+              <span class="month-name">Fiona Diamonds</span>
+            </div>
+            <h3 class="month-title">WebEngage Automation & Zoho CRM Integration</h3>
+            <p class="month-text">
+              Integrated WebEngage customer engagement automation to drive retail diamond sales across stores, and built custom Zoho CRM scripts for client data updates and record synchronization.
+            </p>
+            <div class="month-stats">
+              <div class="stat-pill"><span>Campaigns:</span> <strong>WebEngage</strong></div>
+              <div class="stat-pill"><span>CRM:</span> <strong>Zoho Scripts</strong></div>
+            </div>
+            <ul class="month-highlights">
+              <li>Automated customer engagement campaigns across retail stores</li>
+              <li>Implemented custom Zoho CRM scripts for record management</li>
+              <li>Engineered reliable Node.js data update pipelines</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Engineering Standards & Performance Benchmarks -->
+    <section class="standards-section">
+      <div class="standards-header">
+        <span class="section-tag">Engineering Standards</span>
+        <h2 class="section-headline">Core Principles Built Into Every System</h2>
+      </div>
+      <div class="standards-grid">
+        <div class="standard-card">
+          <div class="standard-icon">⚡</div>
+          <h3>Performance & Latency Drop</h3>
+          <p>Proven track record of optimizing backend modules and queries, achieving up to 90% latency reduction across high-traffic production platforms.</p>
+        </div>
+        <div class="standard-card">
+          <div class="standard-icon">🛡️</div>
+          <h3>End-to-End Ownership</h3>
+          <p>Proven ability to take complete feature ownership from system architecture, schema design, and implementation to automated testing and deployment.</p>
+        </div>
+        <div class="standard-card">
+          <div class="standard-icon">📈</div>
+          <h3>Microservices & Scalability</h3>
+          <p>Strong focus on transitioning monolithic systems into scalable microservices using NestJS, Node.js, and Laravel with Redis caching.</p>
+        </div>
+        <div class="standard-card">
+          <div class="standard-icon">🧪</div>
+          <h3>Swagger & API Contracts</h3>
+          <p>Clear API documentation with Swagger, type-safe structures, and collaborative workflows with cross-functional engineering teams.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-cta-card">
+        <span class="section-tag">Let's Collaborate</span>
+        <h2>Ready to build your next breakthrough system?</h2>
+        <p>Whether you're looking to scale an existing system or engineer a new product from the ground up, I'm always open to discussing new opportunities.</p>
+        <a href="mailto:fahad96133@gmail.com" class="btn-pill accent-btn footer-cta-btn">
+          fahad96133@gmail.com
+          <span class="arrow-circle">→</span>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-logo">Fahad<span>Khan</span></span>
+        <div class="social-links">
+          <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/fahad-khan-0706a4245" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:fahad96133@gmail.com">Email</a>
+        </div>
+        <span class="copyright">© 2026 Fahad Khan. Software Engineer & Full Stack Developer.</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    // Category filter functionality for projects
+    function filterProjects(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const cards = document.querySelectorAll('.project-showcase-card');
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
