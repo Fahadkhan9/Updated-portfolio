@@ -199,31 +199,99 @@ window.addEventListener('scroll', updateScrollTarget, { passive: true });
 window.addEventListener('resize', resizeCanvas, { passive: true });
 window.addEventListener('orientationchange', resizeCanvas, { passive: true });
 
+const INQUIRY_EMAIL_ENDPOINT = 'https://formsubmit.co/ajax/fahad96133@gmail.com';
+
+function getSelectedOptionLabel(id) {
+  const select = document.getElementById(id);
+  if (!select) return '';
+  const option = select.options && select.options[select.selectedIndex];
+  return option ? option.textContent.trim() : select.value;
+}
+
 // Inquiry Form Handler
-function handleInquirySubmit() {
+async function handleInquirySubmit() {
   const submitBtn = document.getElementById('submitBtn');
+  const submitLabel = submitBtn ? submitBtn.querySelector('span') : null;
   const formStatus = document.getElementById('formStatus');
   const form = document.getElementById('inquiryForm');
+
+  const name = (document.getElementById('userName')?.value || '').trim();
+  const phone = (document.getElementById('userPhone')?.value || '').trim();
+  const email = (document.getElementById('userEmail')?.value || '').trim();
+
+  const payload = {
+    Name: name,
+    Phone: phone,
+    Email: email,
+    'Launch Timeline': getSelectedOptionLabel('timeline'),
+    'Biggest Technical Challenge': getSelectedOptionLabel('challenge'),
+    'Estimated Engineering Budget': getSelectedOptionLabel('budget'),
+    'Estimated User Scale': getSelectedOptionLabel('scale'),
+    'Figma or API Specs Ready': getSelectedOptionLabel('specs'),
+    'Submitted Page': window.location.href,
+    _subject: `New Portfolio Inquiry from ${name || 'Visitor'}`,
+    _template: 'table',
+    _replyto: email
+  };
 
   if (submitBtn) {
     submitBtn.disabled = true;
     submitBtn.style.opacity = '0.7';
-    submitBtn.querySelector('span').textContent = 'SENDING INQUIRY...';
+  }
+  if (submitLabel) {
+    submitLabel.textContent = 'SENDING INQUIRY...';
+  }
+  if (formStatus) {
+    formStatus.className = 'form-status-msg';
+    formStatus.textContent = '';
   }
 
-  setTimeout(() => {
+  try {
+    const response = await fetch(INQUIRY_EMAIL_ENDPOINT, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify(payload)
+    });
+
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok || data.success === false || data.success === 'false') {
+      throw new Error(data.message || 'Email delivery failed');
+    }
+
     if (formStatus) {
       formStatus.className = 'form-status-msg success';
-      formStatus.textContent = '✓ Inquiry received! I will review your requirements and reach out shortly.';
+      formStatus.textContent = '✓ Inquiry sent! Every detail has been emailed to Fahad.';
     }
     if (submitBtn) {
       submitBtn.style.opacity = '1';
-      submitBtn.querySelector('span').textContent = 'INQUIRY SENT ✓';
+      submitBtn.disabled = false;
+    }
+    if (submitLabel) {
+      submitLabel.textContent = 'INQUIRY SENT ✓';
+      setTimeout(() => {
+        submitLabel.textContent = 'SUBMIT INQUIRY';
+      }, 3500);
     }
     if (form) {
       form.reset();
     }
-  }, 700);
+  } catch (err) {
+    console.error('Inquiry submission failed:', err);
+    if (formStatus) {
+      formStatus.className = 'form-status-msg error';
+      formStatus.textContent = 'Unable to send right now. Please try again or email fahad96133@gmail.com directly.';
+    }
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.style.opacity = '1';
+    }
+    if (submitLabel) {
+      submitLabel.textContent = 'SUBMIT INQUIRY';
+    }
+  }
 }
 
 // Start immediately if ready or on DOMContentLoaded

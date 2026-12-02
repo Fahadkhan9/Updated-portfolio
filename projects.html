@@ -10,6 +10,32 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="projects-page-body">
+  <!-- Top Scroll Telemetry Progress Laser -->
+  <div class="scroll-telemetry-track" aria-hidden="true">
+    <div class="scroll-telemetry-bar" id="scrollTelemetryBar"></div>
+  </div>
+
+  <!-- Floating Telemetry Section HUD -->
+  <aside class="telemetry-hud" id="telemetryHud" aria-hidden="true">
+    <span class="telemetry-dot"></span>
+    <span class="telemetry-section-label" id="telemetrySectionLabel">01 // SYSTEMS</span>
+    <span class="telemetry-divider">·</span>
+    <span class="telemetry-percent" id="telemetryPercent">00%</span>
+  </aside>
+
+  <!-- Precision Architectural Reticle Cursor -->
+  <div class="precision-cursor" id="precisionCursor" aria-hidden="true">
+    <div class="cursor-brackets" id="cursorBrackets">
+      <span class="bracket tl"></span>
+      <span class="bracket tr"></span>
+      <span class="bracket bl"></span>
+      <span class="bracket br"></span>
+    </div>
+    <div class="cursor-core" id="cursorCore"></div>
+    <div class="cursor-badge" id="cursorBadge">
+      <span class="cursor-badge-text" id="cursorBadgeText">X:000 Y:000</span>
+    </div>
+  </div>
   
   <!-- Ambient Dark Background Shading & Blueprint Grid -->
   <div class="projects-ambient-bg">
@@ -37,30 +63,33 @@
   <main class="projects-main-container">
     
     <!-- Section 1: Page Header & Category Filter (Top Hero) -->
-    <section class="projects-hero-section">
+    <section class="projects-hero-section" id="projectsHeroSection">
       <div class="projects-hero-inner">
-        <span class="section-tag">Selected AI Products &amp; Production Systems</span>
+        <span class="section-tag hero-reveal-tag">Selected AI Products &amp; Production Systems</span>
         <h1 class="projects-page-title">
-          Applied AI Applications,<br>Intelligent Platforms &amp; Scalable Systems
+          <span class="reveal-line-mask"><span class="reveal-line">Applied AI Applications,</span></span>
+          <span class="reveal-line-mask"><span class="reveal-line">Intelligent Platforms &amp; Scalable Systems</span></span>
         </h1>
         <p class="projects-page-subtext">
           A showcase of intelligent AI applications, RAG-powered systems, bilingual compliance engines, and production backend architectures engineered with Next.js, TypeScript, LLMs, PostgreSQL, NestJS, and Node.js.
         </p>
 
-        <!-- Interactive Category Filters -->
-        <div class="projects-filter-bar">
-          <button class="filter-btn active" onclick="filterProjects('all', this)">All Systems (7)</button>
-          <button class="filter-btn" onclick="filterProjects('ai', this)">Applied AI &amp; RAG</button>
-          <button class="filter-btn" onclick="filterProjects('backend', this)">Backend &amp; Microservices</button>
-          <button class="filter-btn" onclick="filterProjects('enterprise', this)">Enterprise Scale</button>
-          <button class="filter-btn" onclick="filterProjects('crm', this)">CRM &amp; Integrations</button>
-          <button class="filter-btn" onclick="filterProjects('fullstack', this)">Full Stack &amp; MERN</button>
+        <!-- Interactive Category Filters with Spring Glider -->
+        <div class="projects-filter-bar" id="projectsFilterBar">
+          <span class="filter-active-glider" id="filterActiveGlider" aria-hidden="true"></span>
+          <button class="filter-btn active" data-filter="all" onclick="filterProjects('all', this)">All Systems (9)</button>
+          <button class="filter-btn" data-filter="ai" onclick="filterProjects('ai', this)">Applied AI &amp; RAG</button>
+          <button class="filter-btn" data-filter="backend" onclick="filterProjects('backend', this)">Backend &amp; Microservices</button>
+          <button class="filter-btn" data-filter="enterprise" onclick="filterProjects('enterprise', this)">Enterprise Scale</button>
+          <button class="filter-btn" data-filter="crm" onclick="filterProjects('crm', this)">CRM &amp; Integrations</button>
+          <button class="filter-btn" data-filter="fullstack" onclick="filterProjects('fullstack', this)">Full Stack &amp; MERN</button>
         </div>
       </div>
+      <div class="hero-scan-rule" id="heroScanRule" aria-hidden="true"></div>
     </section>
 
     <!-- Section 2: All Projects Showcase Grid -->
-    <section class="all-projects-section">
+    <section class="all-projects-section" id="projectsSection">
       <div class="projects-gallery-grid" id="projectsGrid">
 
         <!-- Project 1: Console.Hired -->
@@ -364,7 +393,7 @@
     </section>
 
     <!-- Section 3: 3-Month Production Release Changelog & Quarterly Retrospective -->
-    <section class="retrospective-section">
+    <section class="retrospective-section" id="retrospectiveSection">
       <div class="retrospective-card">
         <div class="retrospective-header">
           <span class="section-tag">3-Month Retrospective</span>
@@ -372,6 +401,17 @@
           <p class="retrospective-desc">
             A chronological breakdown of core production achievements, microservices transitions, and performance optimizations delivered over recent quarters.
           </p>
+        </div>
+
+        <div class="timeline-connector" aria-hidden="true">
+          <div class="timeline-track">
+            <div class="timeline-beam" id="timelineBeam"></div>
+          </div>
+          <div class="timeline-nodes">
+            <span class="timeline-node"><span>01</span></span>
+            <span class="timeline-node"><span>02</span></span>
+            <span class="timeline-node"><span>03</span></span>
+          </div>
         </div>
 
         <div class="timeline-months-grid">
@@ -444,7 +484,7 @@
     </section>
 
     <!-- Section 4: Engineering Standards & Performance Benchmarks -->
-    <section class="standards-section">
+    <section class="standards-section" id="standardsSection">
       <div class="standards-header">
         <span class="section-tag">Engineering Standards</span>
         <h2 class="section-headline">Core Principles Built Into Every System</h2>
@@ -497,21 +537,6 @@
 
   </main>
 
-  <script>
-    // Category filter functionality for projects
-    function filterProjects(category, btn) {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      const cards = document.querySelectorAll('.project-showcase-card');
-      cards.forEach(card => {
-        if (category === 'all' || card.dataset.category === category) {
-          card.style.display = 'flex';
-        } else {
-          card.style.display = 'none';
-        }
-      });
-    }
-  </script>
+  <script type="module" src="projects-motion.js"></script>
 </body>
 </html>

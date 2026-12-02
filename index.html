@@ -10,6 +10,33 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Top Scroll Telemetry Progress Laser -->
+  <div class="scroll-telemetry-track" aria-hidden="true">
+    <div class="scroll-telemetry-bar" id="scrollTelemetryBar"></div>
+  </div>
+
+  <!-- Floating Telemetry Section HUD -->
+  <aside class="telemetry-hud" id="telemetryHud" aria-hidden="true">
+    <span class="telemetry-dot"></span>
+    <span class="telemetry-section-label" id="telemetrySectionLabel">00 // HERO</span>
+    <span class="telemetry-divider">·</span>
+    <span class="telemetry-percent" id="telemetryPercent">00%</span>
+  </aside>
+
+  <!-- Precision Architectural Reticle Cursor -->
+  <div class="precision-cursor" id="precisionCursor" aria-hidden="true">
+    <div class="cursor-brackets" id="cursorBrackets">
+      <span class="bracket tl"></span>
+      <span class="bracket tr"></span>
+      <span class="bracket bl"></span>
+      <span class="bracket br"></span>
+    </div>
+    <div class="cursor-core" id="cursorCore"></div>
+    <div class="cursor-badge" id="cursorBadge">
+      <span class="cursor-badge-text" id="cursorBadgeText">X:000 Y:000</span>
+    </div>
+  </div>
+
   <!-- Fixed Video Canvas Background (Scroll Animation) -->
   <div class="canvas-wrapper">
     <canvas id="animation-canvas"></canvas>
@@ -45,7 +72,10 @@
       <div class="hero-top-grid">
         <div class="hero-main-title">
           <span class="eyebrow">Hey, I'm Fahad Khan</span>
-          <h1 class="glitch-title">Applied AI Engineer &amp;<br>Full Stack Developer</h1>
+          <h1 class="glitch-title">
+            <span class="reveal-line-mask"><span class="reveal-line">Applied AI Engineer &amp;</span></span>
+            <span class="reveal-line-mask"><span class="reveal-line">Full Stack Developer</span></span>
+          </h1>
         </div>
         <div class="hero-statement">
           <h2>Intelligent systems built<br>from end-to-end.</h2>
@@ -677,5 +707,6 @@
   </main>
 
   <script src="script.js"></script>
+  <script type="module" src="main-motion.js"></script>
 </body>
 </html>
